@@ -1,0 +1,41 @@
+{
+  "name": "BMSBookShop",
+  "repo": "BMSBookShop",
+  "version": "1.3.0",
+  "live": true,
+  "artifact": "artifacts/BMSBookShop.jar",
+  "sha256": "2d065fd4e5ddc1ebae9ea9d489de35a66cbc462c0ed8629d23cf464eef7f96dd",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "bms/bookshop/BMSBookShop",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\BMSBookShop.java",
+      "sha256": "67bc2b50e5dae78833372eb342b7bb08a0b3080f73f2a2950e3e180dd8eb89d1",
+      "alternatives": []
+    },
+    {
+      "class": "bms/bookshop/BookSupplies",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\BookSupplies.java",
+      "sha256": "e78811bca0886e22d92461d5f20a38d775f863727ddf67dfa1f4f59f51639c74",
+      "alternatives": []
+    },
+    {
+      "class": "bms/bookshop/Checkout",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\Checkout.java",
+      "sha256": "13850f25a81f2a86b2561be6a8ab1dbdb2ffcc41738bf4d1dedb207f50b8698a",
+      "alternatives": []
+    },
+    {
+      "class": "bms/bookshop/PolicyAudit",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\PolicyAudit.java",
+      "sha256": "ecd905e937206b987bfd56c60a5bc8620282861e82c80bc38418831aad9c6168",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\enchant_shop_20261126\\after\\plugins\\BMSBookShop.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

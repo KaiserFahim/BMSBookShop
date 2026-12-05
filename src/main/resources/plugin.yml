@@ -1,0 +1,13 @@
+name: BMSBookShop
+version: 1.3.0
+main: bms.bookshop.BMSBookShop
+api-version: '26.2'
+depend:
+- AdvancedEnchantments
+- PixelProfiler
+commands:
+  bmsbooks:
+    description: Browse enchantment books and supplies
+permissions:
+  bmsbooks.admin:
+    default: op

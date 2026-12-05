@@ -1,0 +1,471 @@
+currency: shard
+success-rate: 100
+destroy-rate: 0
+purchase-cooldown-ms: 1000
+books:
+  telepathy:
+    name: Telepathy
+    level: 4
+    price: 50
+    equipment: Tools
+    description: Automatically places blocks broken by tools in your inventory.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 220
+  harvest:
+    name: Harvest
+    level: 9
+    price: 100
+    equipment: Hoes
+    description: Chance to harvest in 3x3 area.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 500
+  lifesteal:
+    name: Lifesteal
+    level: 5
+    price: 180
+    equipment: Swords
+    description: A chance to steal health when attacking.
+    pricing-basis: BMS additional book
+  aquatic:
+    name: Aquatic
+    level: 1
+    price: 50
+    equipment: Helmets
+    description: Breathe underwater.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 190
+  sniper:
+    name: Sniper
+    level: 5
+    price: 150
+    equipment: Bow
+    description: Headshots with bows deal double damage.
+    pricing-basis: BMS additional book
+  planter:
+    name: Planter
+    level: 3
+    price: 90
+    equipment: Hoes
+    description: Plant seeds in a 3x3 area by shift+right-clicking.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 450
+  armored:
+    name: Armored
+    level: 4
+    price: 140
+    equipment: Armor
+    description: Decreases damage from enemy swords by 2% per level.
+    pricing-basis: BMS additional book
+  autoreel:
+    name: Auto Reel
+    level: 4
+    price: 64
+    equipment: Fishing Rod
+    description: Automatically reels in the fishing rod when it gets a bite.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 320
+  critical:
+    name: Critical
+    level: 3
+    price: 110
+    equipment: Swords
+    description: Increase damage done with critical hit.
+    pricing-basis: BMS additional book
+  glowing:
+    name: Glowing
+    level: 1
+    price: 50
+    equipment: Helmet
+    description: Gives permanent night vision.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 175
+  trench:
+    name: Trench
+    level: 9
+    price: 1000
+    equipment: Pickaxes, Shovels
+    description: Chance to break in 3x3 area.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 5000
+  implants:
+    name: Implants
+    level: 3
+    price: 65
+    equipment: Helmets
+    description: Chance to restore food every few seconds.
+    pricing-basis: BMS additional book
+  veinminer:
+    name: Vein Miner
+    level: 3
+    price: 56
+    equipment: Pickaxes
+    description: Mine entire vein of ores
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 280
+  springs:
+    name: Springs
+    level: 3
+    price: 50
+    equipment: Boots
+    description: Gives jump boost.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 250
+  safeguard:
+    name: Safeguard
+    level: 2
+    price: 95
+    equipment: Armor
+    description: Chance to gain Damage Resistance when defending.
+    pricing-basis: BMS additional book
+  bait:
+    name: Bait
+    level: 3
+    price: 56
+    equipment: Fishing Rod
+    description: Chance to receive double fishing drops.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 280
+  smelting:
+    name: Smelting
+    level: 3
+    price: 56
+    equipment: Pickaxes
+    description: Chance to smelt mined blocks.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 280
+  dodge:
+    name: Dodge
+    level: 5
+    price: 150
+    equipment: Armor
+    description: Chance to dodge physical enemy, chance increases when sneaking.
+    pricing-basis: BMS additional book
+  replanter:
+    name: Replanter
+    level: 1
+    price: 120
+    equipment: Hoes
+    description: Replants crops when you break them.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 600
+  obsidianshield:
+    name: Obsidianshield
+    level: 1
+    price: 64
+    equipment: Armor
+    description: Gives permanent fire resistance.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 320
+  beastslayer:
+    name: Beastslayer
+    level: 4
+    price: 90
+    equipment: Swords, Axes
+    description: Increases damage dealt to Hostile Mobs.
+    pricing-basis: BMS additional book
+  fuddle:
+    name: Fuddle
+    level: 3
+    price: 96
+    equipment: Swords
+    description: Disorganize opponent's hotbar.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 480
+  hook:
+    name: Hook
+    level: 3
+    price: 50
+    equipment: Fishing Rod
+    description: Get more exp from fishing.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 200
+  reinforced:
+    name: Reinforced
+    level: 4
+    price: 100
+    equipment: Elytra
+    description: Reduces damage dealt to you.
+    pricing-basis: BMS additional book
+  potatoplanter:
+    name: Potato Planter
+    level: 3
+    price: 90
+    equipment: Hoes
+    description: Plant potatoes in a 3x3 area by shift+right-clicking.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 450
+  inquisitive:
+    name: Inquisitive
+    level: 4
+    price: 50
+    equipment: Swords
+    description: Chance to increase EXP drops from mobs.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 200
+  tank:
+    name: Tank
+    level: 4
+    price: 140
+    equipment: Armor
+    description: Chance to decreases damage from enemy axes by 2% per level.
+    pricing-basis: BMS additional book
+  carrotplanter:
+    name: Carrot Planter
+    level: 3
+    price: 90
+    equipment: Hoes
+    description: Plant carrots in a 3x3 area by shift+right-clicking.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 450
+  gears:
+    name: Gears
+    level: 3
+    price: 60
+    equipment: Boots
+    description: Added speed when equipped.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 300
+  abiding:
+    name: Abiding
+    level: 1
+    price: 52
+    equipment: Weapons
+    description: Weapons with this enchant become unbreakable
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 260
+  experience:
+    name: Experience
+    level: 5
+    price: 50
+    equipment: Tools
+    description: Chance to get more experience from ores.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 185
+  doublestrike:
+    name: Double Strike
+    level: 3
+    price: 200
+    equipment: Swords
+    description: A chance to strike twice.
+    pricing-basis: BMS additional book
+  lucky:
+    name: Lucky
+    level: 3
+    price: 50
+    equipment: Fishing Rod
+    description: Chance to increase luck while fishing.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 220
+  lavawalker:
+    name: Lava Walker
+    level: 1
+    price: 50
+    equipment: Boots
+    description: Walk on Lava.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 245
+  haste:
+    name: Haste
+    level: 3
+    price: 58
+    equipment: Tools
+    description: Allows you to swing your tools faster.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 290
+  decapitation:
+    name: Decapitation
+    level: 3
+    price: 50
+    equipment: Swords, Axes
+    description: Chance to have opponents head drop on death.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 250
+  reforged:
+    name: Reforged
+    level: 10
+    price: 50
+    equipment: Weapons and tools
+    description: Protects weapons and tools durability, items will be take longer
+      to break.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 120
+  scare:
+    name: Scare
+    level: 5
+    price: 100
+    equipment: Weapons
+    description: Chance to replace your opponents helmet to a pumpkin for a short
+      time.
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 500
+  timber:
+    name: Timber
+    level: 3
+    price: 50
+    equipment: Axes
+    description: Chance to break a tree in one hit
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 200
+  unbreakable:
+    name: Unbreakable
+    level: 1
+    price: 50
+    equipment: Tools
+    description: Tools with this enchant become unbreakable
+    pricing-basis: Video Pebbles / 5, minimum 50 Shards
+    video-pebbles: 195
+  arrowdeflect:
+    name: Arrow Deflect
+    level: 4
+    price: 120
+    equipment: Armor
+    description: Chance to prevent enemy arrow from dealing damage.
+    pricing-basis: BMS additional book
+display-order:
+- aquatic
+- critical
+- haste
+- telepathy
+- trench
+- smelting
+- carrotplanter
+- doublestrike
+- reinforced
+- glowing
+- scare
+- harvest
+- springs
+- fuddle
+- obsidianshield
+- abiding
+- timber
+- bait
+- lucky
+- potatoplanter
+- arrowdeflect
+- hook
+- veinminer
+- lavawalker
+- decapitation
+- unbreakable
+- sniper
+- inquisitive
+- dodge
+- autoreel
+- implants
+- tank
+- armored
+- reforged
+- safeguard
+- beastslayer
+- replanter
+- planter
+- lifesteal
+- gears
+- experience
+utilities:
+  revelation:
+    name: Prism Seal
+    price: 50
+    material: PAPER
+    description: Arranges your custom enchantments by rarity and displays their total.
+    count-needed: 1 per equipment item.
+    lore:
+    - '&7Bring order to enchanted equipment.'
+    - '&7Groups custom enchants by rarity'
+    - '&7and shows how many it carries.'
+    - '&7One seal is used per item.'
+    - '&ePlace onto equipment in your inventory.'
+  extraction:
+    name: Echo Sigil
+    price: 150
+    material: INK_SAC
+    description: Draws one eligible enchantment at random from equipment into a reusable
+      book.
+    count-needed: 1 per enchantment recovered.
+    lore:
+    - '&7Reclaim an enchantment from your gear.'
+    - '&7One eligible enchant is chosen at random'
+    - '&7and removed into a reusable book.'
+    - '&a100% success &8| &a0% destruction'
+    - '&7One sigil is used per recovery.'
+    - '&ePlace onto equipment in your inventory.'
+  universal_book:
+    name: Arcane Binding
+    price: 50
+    material: ENCHANTED_BOOK
+    description: Expands equipment capacity by one custom enchantment slot; maximum
+      13.
+    count-needed: 1 per extra slot; 4 to increase the default 9 to 13.
+    lore:
+    - '&7Make room for another enchantment.'
+    - '&7Increases custom enchant capacity by &a1&7.'
+    - '&7Capacity cannot exceed &f13&7.'
+    - '&7Four bindings expand default 9 to 13.'
+    - '&ePlace onto equipment in your inventory.'
+  fisherman:
+    name: Tide Ledger
+    price: 100
+    material: FIREWORK_STAR
+    description: Keeps a running record of fish caught with the marked rod.
+    count-needed: 1 per fishing rod.
+    lore:
+    - '&7Give your fishing rod a catch record.'
+    - '&7Counts the fish caught with that rod.'
+    - '&7One ledger marks one fishing rod.'
+    - '&ePlace onto a rod in your inventory.'
+  warrior:
+    name: Valor Mark
+    price: 100
+    material: MAGMA_CREAM
+    description: Records kills made with the marked weapon.
+    count-needed: 1 per weapon.
+    lore:
+    - '&7Let your weapon keep its battle record.'
+    - '&7Adds a counter for kills with this weapon.'
+    - '&7One mark is used per weapon.'
+    - '&ePlace onto a weapon in your inventory.'
+  slayer:
+    name: Hunt Ledger
+    price: 100
+    material: SLIME_BALL
+    description: Records mob defeats made with the marked weapon.
+    count-needed: 1 per weapon.
+    lore:
+    - '&7Keep a record of your hunts.'
+    - '&7Counts mobs defeated with this weapon.'
+    - '&7One ledger marks one weapon.'
+    - '&ePlace onto a weapon in your inventory.'
+  blocktrack:
+    name: Quarry Chronicle
+    price: 100
+    material: SLIME_BALL
+    description: Records blocks mined with the marked tool.
+    count-needed: 1 per tool.
+    lore:
+    - '&7Let your tool record the work it has done.'
+    - '&7Adds a counter for blocks mined.'
+    - '&7One chronicle marks one tool.'
+    - '&ePlace onto a tool in your inventory.'
+  renametag:
+    name: Signature Charm
+    price: 50
+    material: NAME_TAG
+    description: Personalizes the name of your enchanted equipment.
+    count-needed: 1 per rename.
+    lore:
+    - '&7Give your enchanted equipment a new name.'
+    - '&7One charm is used per rename.'
+    - '&eRight-click to begin, then follow the prompt.'
+  slot_increaser:
+    name: Aether Socket
+    price: 50
+    material: ENDER_EYE
+    description: Opens one additional custom enchantment slot, up to 13 total.
+    count-needed: 1 per extra slot; 4 to increase default 9 to 13.
+    lore:
+    - '&7Open another space for custom enchantments.'
+    - '&7Adds &a1 &7slot, with a limit of &f13&7.'
+    - '&7One socket is used per additional slot.'
+    - '&7Shares the capacity limit with Arcane Binding.'
+    - '&ePlace onto equipment in your inventory.'
